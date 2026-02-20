@@ -1,1 +1,6 @@
-# config_loader_0220
+# Config Loader
+
+config.json faylni o‘qiydi.
+
+## Run
+python main.py
